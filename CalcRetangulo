@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class CalcRetangulo {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+
+		Retangulo rect = new Retangulo();
+
+		System.out.println("Insira a largura do retangulo");
+		rect.largura = sc.nextDouble();
+		System.out.println("Insira a altura do retangulo");
+		rect.altura = sc.nextDouble();
+
+		
+		System.out.printf("A area é %.2f%n", rect.Area());
+		System.out.printf("O perimetro é %.2f%n", rect.Perimetro());
+		System.out.printf("A diagonal é %.2f%n", rect.Diagonal());
+		sc.close();
+	}
+
+}
